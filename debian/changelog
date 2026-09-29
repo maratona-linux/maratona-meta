@@ -1,3 +1,10 @@
+maratona-meta (20260928) noble; urgency=medium
+
+  * Replace old default URL for epiphany
+  * Bump copyright years
+
+ -- Davi Antônio da Silva Santos <antoniossdavi@gmail.com>  Mon, 28 Sep 2026 23:10:59 -0300
+
 maratona-meta (20240530) noble; urgency=medium
 
   * Migrate package to Ubuntu noble 24.04
